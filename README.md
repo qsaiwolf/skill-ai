@@ -9,10 +9,6 @@ Production-grade AI Agent Skills and Always-On Foundational Guardrails engineere
 ```text
 skill-ai/
 ├── README.md                                                  # Repository index & installation guide
-├── skill-router/                                              # Intelligent Skill Orchestrator v4.0
-│   ├── SKILL.md                                               # Context-aware router with Fast-Track & Pipeline modes
-│   └── references/
-│       └── constitutional-kernel.md                           # Layer-0 Constitutional Kernel specification
 ├── qw-account-system/                                         # [QW Domain] Full-Stack Zero-Trust Account & Auth System
 │   ├── SKILL.md                                               # Primary agent skill instructions & execution workflow
 │   ├── BLUEPRINT.md                                           # Comprehensive architectural blueprint (Arabic reference)
@@ -41,7 +37,7 @@ skill-ai/
 
 ## 🏛️ Layer 0: The Constitutional Kernel (Always-On Guardrails)
 
-Unlike standard task skills, the **Constitutional Kernel** skills are permanently active across every session and automatically enforced by [`skill-router`](./skill-router/SKILL.md):
+Unlike standard task skills, the **Constitutional Kernel** skills are permanently active across every session:
 
 | Skill | Layer Role | Enforcement Gate |
 |-------|------------|------------------|
@@ -65,12 +61,6 @@ An end-to-end, enterprise-grade authentication and account management skill (**1
 
 📖 **Arabic Architectural Blueprint:** [`qw-account-system/BLUEPRINT.md`](./qw-account-system/BLUEPRINT.md)
 
-### 2. [`skill-router` (v4.0)](./skill-router/SKILL.md) — Context-Aware Orchestrator
-Routes user goals to the optimal specialized skill(s) while permanently enforcing the **Layer-0 Constitutional Kernel** ([`constitutional-kernel.md`](./skill-router/references/constitutional-kernel.md)):
-- **Fast-Track Mode (`Confidence >= 90%`):** Skips unnecessary comparison tables when a clear winner exists and begins execution immediately.
-- **Excluded Skills Recovery:** Automatically inspects skills truncated under `excluded due to context budget limits` by reading their `SKILL.md` frontmatter before scoring.
-- **Comparison, Auto-Pilot & Hybrid Modes:** Supports structured 2–4 skill comparison tables, instant Auto-Pilot execution with a destructive-only safety gate, and multi-skill pipelines with `research` subagent delegation.
-
 ---
 
 ## ⚙️ Installation
@@ -80,7 +70,7 @@ Clone this repository and install the complete skill suite into your agent's ski
 ### Windows (PowerShell)
 ```powershell
 git clone https://github.com/qsaiwolf/skill-ai.git
-foreach ($skill in @("skill-router", "qw-account-system", "agy-output-style", "agy-context-optimizer", "agy-code-guard", "agy-error-protocol")) {
+foreach ($skill in @("qw-account-system", "agy-output-style", "agy-context-optimizer", "agy-code-guard", "agy-error-protocol")) {
   Copy-Item -Path ".\skill-ai\$skill" -Destination "$HOME\.gemini\config\skills\$skill" -Recurse -Force
 }
 ```
@@ -88,7 +78,7 @@ foreach ($skill in @("skill-router", "qw-account-system", "agy-output-style", "a
 ### macOS / Linux
 ```bash
 git clone https://github.com/qsaiwolf/skill-ai.git
-cp -r ./skill-ai/{skill-router,qw-account-system,agy-output-style,agy-context-optimizer,agy-code-guard,agy-error-protocol} ~/.gemini/config/skills/
+cp -r ./skill-ai/{qw-account-system,agy-output-style,agy-context-optimizer,agy-code-guard,agy-error-protocol} ~/.gemini/config/skills/
 ```
 
 ---
