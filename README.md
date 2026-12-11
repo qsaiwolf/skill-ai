@@ -83,10 +83,44 @@ These 9 custom skills include deterministic Python stdlib CLIs (verified by unit
 
 ---
 
-## Quick Start / طرق الاستخدام والتثبيت
+## Quick Start / طرق التنزيل والتثبيت (للمبرمجين والوكلاء)
 
-### Option A: Selective Download from GitHub (Single Section Only)
-If you do **not** want to download all 9,033 skills, use Git Sparse Checkout to pull only the section(s) you need:
+### Option A: One-Line Terminal Install via `npx skills` (Recommended — like `skills.sh`)
+Works out of the box with **Antigravity, Claude Code, Cursor, Codex, OpenCode, and GitHub Copilot** (requires Node.js 18+):
+
+```bash
+# 1. List skills in any section without installing (-l)
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/02-carpentry-woodworking-architecture -l
+
+# 2. Install one specific skill globally (-g -y)
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/02-carpentry-woodworking-architecture --skill carpentry-engineering-machinery -g -y
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/01-medicine-clinical-biology --skill medical-evidence-reader -g -y
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/13-video-photo-montage-media --skill video-photo-montage-ffmpeg -g -y
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/14-crypto-blockchain-web3-mining --skill crypto-mining-blockchain-ops -g -y
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/15-3d-modeling-blender-shaders --skill 3d-modeling-blender-pbr -g -y
+
+# 3. Install an entire section for specific agents (-a)
+npx skills add https://github.com/qsaiwolf/skill-ai/tree/main/sections/04-electronics-pcb-embedded-iot --skill '*' -a claude-code cursor codex antigravity -g -y
+
+# 4. Search & install any skill from the full repository (--full-depth)
+npx skills add qsaiwolf/skill-ai --full-depth --skill self-improving-agent -g -y
+
+# 5. Use one skill ad-hoc without installing it permanently
+npx skills use https://github.com/qsaiwolf/skill-ai/tree/main/sections/15-3d-modeling-blender-shaders --skill 3d-modeling-blender-pbr
+
+# 6. Manage installed skills
+npx skills list -g
+npx skills update -g
+npx skills remove -g carpentry-engineering-machinery
+```
+
+> **Windows Tip (`schannel: SEC_E_UNTRUSTED_ROOT`):** If `git` or `npx skills` reports an SSL root error on Windows behind a proxy/antivirus, switch Git to OpenSSL once:
+> ```powershell
+> git config --global http.sslBackend openssl
+> ```
+
+### Option B: Selective Download via Git Sparse Checkout (Zero Node.js)
+Pull **only** the section folder(s) you want instead of cloning all 9,033 skills:
 
 ```bash
 git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -95,7 +129,7 @@ cd skill-ai
 git sparse-checkout set sections/04-electronics-pcb-embedded-iot sections/15-3d-modeling-blender-shaders
 ```
 
-### Option B: Search Offline via CLI or Excel
+### Option C: Search Offline via CLI or Excel (`catalog.db` / `catalog.csv`)
 Requires Python 3.8+ (zero external packages needed):
 
 ```bash
@@ -106,7 +140,7 @@ python scripts/search_skills.py "stm32 OR kicad" --limit 20
 ```
 - Non-developers can open [`catalog.csv`](./catalog.csv) directly in Excel or Google Sheets to filter by section, pricing, or description.
 
-### Option C: Install a Single Skill or Entire Section into Your AI Agent
+### Option D: Install Locally Using `scripts/install_skills.py`
 ```bash
 # Install one skill into ~/.agents/skills (default)
 python scripts/install_skills.py --skill carpentry-engineering-machinery
@@ -129,15 +163,23 @@ python scripts/install_skills.py --skill medical-evidence-reader --target ~/.gem
 
 ---
 
-## Agensi Marketplace Skills (Paid & Free)
+## Agensi MCP Guide / دليل استخدام منصة Agensi (Paid & Free)
 
-Skills from [Agensi](https://agensi.io) are **indexed only** in [`AGENSI_INDEX.md`](./AGENSI_INDEX.md) (**1,163 Paid** / **169 Free**) and are never copied into `sections/`. Inside an Agensi-connected agent session, load or purchase them on demand:
+[Agensi](https://agensi.io) is an MCP-powered marketplace of verified skills and cloud tools (**1,163 Paid** / **169 Free** indexed in [`AGENSI_INDEX.md`](./AGENSI_INDEX.md)). Unlike GitHub `SKILL.md` folders, Agensi skills load **dynamically on demand** inside your agent session so you always get the latest version and creators' paid IP remains protected.
 
-```text
-get_skill(slug="self-improving-agent")
-```
+### How to Use Agensi in Your Agent
+1. **Connect & Sign In:** Enable the `agensi` MCP server in Antigravity / Claude Code / Cursor (`https://agensi.io`) and link your account.
+2. **Browse & Search:**
+   - Ask your agent to run `list_categories` or `get_popular(timeframe="all_time")`.
+   - Search with `search_skills(query="...", category="...", sort="most_installed")`.
+3. **Load Free Skills or Buy Paid Skills:**
+   - **Free skills:** `get_skill(slug="self-improving-agent")` loads the instructions immediately into the session.
+   - **Paid skills:** Calling `get_skill(slug="qw-account-system-pro")` shows the price and offer first; confirm purchase with `confirm=true` using your Agensi balance or card.
+   - **Check owned skills & balance:** `my_library` and `my_credits`.
+4. **Use Cloud Tools Without API Keys:** Run media, voice, or data tools via `find_tools` $\rightarrow$ `quote_tool` $\rightarrow$ `run_tool`.
+5. **Creator Listings Included Here:** Paid creator skills (`QW Account System Pro` — `$7.00`, `AMXX Pawn Expert & Decompiler` — `$50.00`) are strictly listed under the **Paid** section of [`AGENSI_INDEX.md`](./AGENSI_INDEX.md) (never added to free `sections/`), alongside their free companion editions (`QW Account Essentials`, `AMXX Pawn Scripting Essentials`).
 
-Creator paid listings (including `QW Account System Pro` and `AMXX Pawn Expert & Decompiler`) remain strictly under the **Paid** section of [`AGENSI_INDEX.md`](./AGENSI_INDEX.md) and are excluded from free open-source directories.
+> See the complete **Agensi Usage Guide + 1,332 Indexed Skills** in [`AGENSI_INDEX.md`](./AGENSI_INDEX.md).
 
 ---
 

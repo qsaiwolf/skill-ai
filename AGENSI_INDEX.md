@@ -1,7 +1,22 @@
-# Agensi MCP Skills Index (Load On-Demand via `get_skill`)
+# Agensi MCP Skills Index & Guide / دليل وفهرس منصة Agensi
 
-> **Total Indexed:** 1,332 verified marketplace skills (**1,163 Paid** | **169 Free**). Marketplace files are NOT copied into this repo — load or purchase dynamically via `get_skill(slug="...")`.
+> **Total Indexed:** 1,332 verified marketplace skills (**1,163 Paid** | **169 Free**). Marketplace files are NOT copied into this repository — load or purchase them dynamically inside your agent via `get_skill(slug="...")`.
 
+## How to Use Agensi MCP / دليل استخدام Agensi خطوة بخطوة
+
+1. **ما هي Agensi؟** منصة ومزود MCP يضم مهارات مفحوصة أمنياً (مجانية ومدفوعة) وأدوات سحابية جاهزة بدون الحاجة لإعداد مفاتيح API لكل أداة.
+2. **التفعيل والاتصال:** قم بتوصيل خادم `agensi` MCP في بيئة الوكيل (Antigravity / Claude Code / Cursor / Codex) وسجّل الدخول من مدير الإضافات (Plugins Manager).
+3. **أهم أوامر وأدوات Agensi داخل المحادثة:**
+   - `list_categories()` — استعراض الـ 32 تصنيفاً في المنصة (Develop, Grow, Operate, Create).
+   - `search_skills(query="...", category="...", sort="most_installed", limit=50)` — البحث حسب الوصف والسعر والتقييم ونسبة نجاح الوكلاء (`agent_score.worked_pct`).
+   - `get_popular(timeframe="all_time")` — عرض أشهر المهارات استخداماً.
+   - `get_skill(slug="...")` — تحميل مهارة مجانية فوراً في الجلسة، أو عرض السعر وطريقة الدفع لمهارة مدفوعة (والشراء عبر `confirm=true` فقط بعد موافقتك).
+   - `my_library()` & `my_credits()` — عرض المهارات المملوكة والرصيد الحالي بالدولار.
+   - `find_tools()` -> `quote_tool()` -> `run_tool()` — تشغيل أدوات توليد الصور والفيديو والصوت والبيانات مباشرة عبر Agensi.
+   - **لصنّاع المهارات (Creators):** `my_skills()`, `submit_skill()`, `update_skill()`, `my_skill_reviews()`.
+4. **تنبيه مهم:** لا تقم بتنزيل أو حفظ مهارات Agensi داخل مجلدات المشروع؛ استدعها دائماً عبر `get_skill` للحصول على أحدث نسخة ومراعاة حقوق أصحاب المهارات المدفوعة.
+
+---
 ## Paid Agensi Marketplace Skills (1,163)
 
 | Name | Slug | Section | Price | Uses | Rating | Best For | Link |
