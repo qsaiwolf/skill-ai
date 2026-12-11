@@ -1,0 +1,4 @@
+interface:
+  display_name: "EMC & ESD Design Reviewer"
+  short_description: "Find noise paths and protect external ports"
+  default_prompt: "Use $emc-esd-design-reviewer to analyze EMC, return paths, cables, shielding, and ESD protection."

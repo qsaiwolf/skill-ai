@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded Design Orchestrator"
+  short_description: "Coordinate a complete embedded design review"
+  default_prompt: "Use $embedded-design-orchestrator to turn this product into a complete cross-domain design and verification plan."

@@ -1,0 +1,63 @@
+{
+ "species": "walnut",
+ "mc_swing": 4,
+ "parts": {
+  "^MiterKey_": {
+   "role": "insert"
+  },
+  "^Door_Board_": {
+   "grain": "z",
+   "cut": "flat",
+   "why": "bookmatched pair (client, 26 Nov 2026: \"where are the bookmatched doors\"): flat sawn, the R leaf mirrors the L leaf, cathedrals up"
+  },
+  "^Door_Breadboard_": {
+   "grain": "x"
+  },
+  "^Side_(Left|Right)$": {
+   "grain": "z"
+  },
+  "^Divider$": {
+   "grain": "z"
+  },
+  "^Shelf$": {
+   "grain": "x"
+  },
+  "^Drawer_Bottom$": {
+   "grain": "x",
+   "species": "cedar",
+   "cut": "flat"
+  },
+  "^Door_Spline$": {
+   "role": "ignore"
+  }
+ },
+ "movement_ok": [
+  [
+   "^Bottom$",
+   "^Rail_(Left|Right)$",
+   "case sits on the stand, held with wood buttons"
+  ]
+ ],
+ "allow": [
+  [
+   "^(Leg|Rail)_",
+   "^(Side_|Back_|Bottom$)",
+   "case sits on the stand with a reveal"
+  ],
+  [
+   "^Back_",
+   "^Shelf$",
+   "back frame sits behind the shelf, not glued to it"
+  ],
+  [
+   "^Drawer_",
+   "^(Shelf|Bottom|Divider|Side_)",
+   "drawer slides"
+  ],
+  [
+   "^Hinge",
+   "^(Hinge|HScrew)",
+   "hinge leaves and knuckles"
+  ]
+ ]
+}

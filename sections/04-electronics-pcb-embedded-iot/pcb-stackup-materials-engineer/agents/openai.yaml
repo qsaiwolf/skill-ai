@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Stack-up & Materials Engineer"
+  short_description: "Review stack-ups, materials, tolerances and substitutions"
+  default_prompt: "Use $pcb-stackup-materials-engineer to develop an evidence-backed PCB construction and material substitution review."

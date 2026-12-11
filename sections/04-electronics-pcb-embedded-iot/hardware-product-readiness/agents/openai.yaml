@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hardware Product Readiness"
+  short_description: "Validate product, supply, and production readiness"
+  default_prompt: "Use $hardware-product-readiness to assess product evidence, cost, resources, supply chain, and scale-up readiness."

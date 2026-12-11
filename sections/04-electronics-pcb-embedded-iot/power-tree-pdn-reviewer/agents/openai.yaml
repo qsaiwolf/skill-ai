@@ -1,0 +1,4 @@
+interface:
+  display_name: "Power Tree & PDN Reviewer"
+  short_description: "Design rails, protection, thermals, and PDN"
+  default_prompt: "Use $power-tree-pdn-reviewer to build and review the complete power tree and decoupling strategy."

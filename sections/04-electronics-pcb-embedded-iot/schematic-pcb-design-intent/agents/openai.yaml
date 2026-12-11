@@ -1,0 +1,4 @@
+interface:
+  display_name: "Schematic & PCB Design Intent"
+  short_description: "Create implementation-ready PCB constraints"
+  default_prompt: "Use $schematic-pcb-design-intent to convert the engineering requirements into schematic, layout, and manufacturing constraints."

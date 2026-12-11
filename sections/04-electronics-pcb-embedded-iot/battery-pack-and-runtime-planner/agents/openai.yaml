@@ -1,0 +1,4 @@
+interface:
+  display_name: "Battery Pack & Runtime Planner"
+  short_description: "Size batteries, packs, charging, and runtime"
+  default_prompt: "Use $battery-pack-and-runtime-planner to size and review the battery, pack, charger, and runtime."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Load Driver & Thermal Safety"
+  short_description: "Verify power drivers, loads, faults, and heat"
+  default_prompt: "Use $load-driver-thermal-safety to design and verify this actuator or high-current load stage."

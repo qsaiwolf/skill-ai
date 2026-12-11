@@ -1,0 +1,4 @@
+interface:
+  display_name: "JLCPCB Parts Library"
+  short_description: "Search JLCPCB stock and import KiCad CAD"
+  default_prompt: "Use $jlcpcb-parts-library to find a suitable JLCPCB part, verify live stock, and inspect its KiCad library assets."

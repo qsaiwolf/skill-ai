@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded System Architect"
+  short_description: "Select and validate embedded compute architecture"
+  default_prompt: "Use $embedded-system-architect to select and verify the controller architecture for this embedded system."

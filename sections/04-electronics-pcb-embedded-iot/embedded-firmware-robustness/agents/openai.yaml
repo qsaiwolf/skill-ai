@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded Firmware Robustness"
+  short_description: "Harden hardware-facing firmware and recovery"
+  default_prompt: "Use $embedded-firmware-robustness to review initialization, drivers, validation, watchdogs, and fault recovery."

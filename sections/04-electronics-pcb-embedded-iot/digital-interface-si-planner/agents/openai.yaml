@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digital Interface & SI Planner"
+  short_description: "Plan digital links and signal integrity"
+  default_prompt: "Use $digital-interface-si-planner to select and constrain the digital interfaces in this design."

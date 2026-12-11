@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digital Control Implementation"
+  short_description: "Design stable sampled control and PID"
+  default_prompt: "Use $digital-control-implementation to model and implement this sampled feedback or motion-control loop."

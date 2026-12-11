@@ -1,0 +1,4 @@
+interface:
+  display_name: "High-speed Channel Verification"
+  short_description: "Audit channel models, margins and measurement evidence"
+  default_prompt: "Use $high-speed-channel-verification to audit the channel models and establish reproducible verification criteria and evidence."

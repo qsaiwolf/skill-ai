@@ -1,0 +1,4 @@
+interface:
+  display_name: "S-parameter Network Auditor"
+  short_description: "Audit Touchstone and VNA network artifacts"
+  default_prompt: "Use $s-parameter-network-auditor to inspect this network file and report whether its ports, references, bandwidth, and conditioning are suitable for the intended analysis."

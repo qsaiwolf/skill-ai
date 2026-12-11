@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compliance & Risk Discovery"
+  short_description: "Research compliance scope and risk evidence"
+  default_prompt: "Use $compliance-risk-discovery to identify current compliance obligations, risks, and required evidence for this product."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mixed-Signal Sensor Chain"
+  short_description: "Design sensor, ADC, DAC, and calibration chains"
+  default_prompt: "Use $mixed-signal-sensor-chain-designer to design and error-budget this measurement or analog-output chain."

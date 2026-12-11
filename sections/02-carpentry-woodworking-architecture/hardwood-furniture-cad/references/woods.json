@@ -1,0 +1,804 @@
+{
+ "_about": "THE wood library (one source for every render, reel, card and web GLB). Read by scripts/woodlib.py and scripts/blender/woodlib_bl.py. Colours are sRGB 0..1. 'photo' is what the wood must look like in a neutral, correctly exposed studio photo (white paper about 0.92): median and 10th/90th percentile of the wood pixels, measured from the reference boards listed in 'refs'. 'albedo' is the base colour that gives that photo under neutral light (glTF viewers, model-viewer). 'house' is the gain each house studio needs so its tonemapper lands on 'photo' (set by scripts/woodlib_calibrate.py, never by hand). Change a number here, never in a pipeline.",
+ "version": "2026-11-26.1",
+ "species": {
+  "walnut": {
+   "name": "black walnut (Juglans nigra), oiled",
+   "photo": {
+    "median": [
+     0.4,
+     0.28,
+     0.19
+    ],
+    "p10": [
+     0.27,
+     0.18,
+     0.11
+    ],
+    "p90": [
+     0.52,
+     0.39,
+     0.29
+    ],
+    "sap": [
+     0.66,
+     0.5,
+     0.33
+    ]
+   },
+   "refs": [
+    "wood-database.com black walnut: finished full board (median 0.443 0.318 0.227) and sealed sample (0.204 0.114 0.047), averaged toward the board; measured 26 Nov 2026"
+   ],
+   "albedo": {
+    "early": [
+     0.4423,
+     0.3419,
+     0.2688
+    ],
+    "late": [
+     0.2699,
+     0.2043,
+     0.1565
+    ],
+    "sap": [
+     0.68,
+     0.52,
+     0.35
+    ],
+    "sap_late": [
+     0.56,
+     0.41,
+     0.26
+    ]
+   },
+   "rings_per_in": 5.0,
+   "late_frac": 0.2,
+   "late_soft": 0.15,
+   "porosity": "semi",
+   "pores": 0.3,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.3,
+   "streak": 0.18,
+   "board_tone": 0.05,
+   "roughness": 0.48,
+   "specular": 0.15,
+   "flat_depth_in": 4.5,
+   "taper": 0.035,
+   "heart_radius_in": 7.5,
+   "fit": {
+    "median": [
+     0.427,
+     0.329,
+     0.259
+    ],
+    "p10": [
+     0.365,
+     0.278,
+     0.22
+    ],
+    "p90": [
+     0.459,
+     0.353,
+     0.278
+    ],
+    "max_err": 0.0005
+   },
+   "look": {
+    "median": [
+     0.427,
+     0.329,
+     0.259
+    ],
+    "p10": [
+     0.34,
+     0.255,
+     0.2
+    ],
+    "p90": [
+     0.482,
+     0.373,
+     0.298
+    ],
+    "source": "the PM case reel walnut the client picked over the first library walnut (\"u had a better version in this reel\", 26 Nov 2026): cooler, greyer chocolate, fine streaky grain, low ring contrast; measured on the milled boards in the reel; then \"a lot better but the grain needs a lil more contrast\" (26 Nov): p10 lowered"
+   },
+   "fibre": 0.12,
+   "ring_break": 0.6,
+   "ring_fade": 0.15,
+   "ring_jag": 0.005,
+   "streak_fine": 0.08,
+   "apex_soft": 0.45,
+   "late_floor": 0.36
+  },
+  "ash": {
+   "name": "white ash (Fraxinus americana), oiled",
+   "photo": {
+    "median": [
+     0.77,
+     0.63,
+     0.45
+    ],
+    "p10": [
+     0.69,
+     0.55,
+     0.37
+    ],
+    "p90": [
+     0.86,
+     0.74,
+     0.56
+    ],
+    "sap": [
+     0.79,
+     0.65,
+     0.47
+    ]
+   },
+   "refs": [
+    "wood-database.com white ash: sealed sample (median 0.773 0.627 0.439), sanded sample (0.812 0.690 0.553); measured 26 Nov 2026"
+   ],
+   "albedo": {
+    "early": [
+     0.8329,
+     0.7942,
+     0.7398
+    ],
+    "late": [
+     0.662,
+     0.5325,
+     0.3474
+    ],
+    "sap": [
+     0.86,
+     0.82,
+     0.76
+    ],
+    "sap_late": [
+     0.76,
+     0.69,
+     0.59
+    ]
+   },
+   "rings_per_in": 4.0,
+   "late_frac": 0.25,
+   "late_soft": 0.12,
+   "porosity": "ring",
+   "pores": 0.55,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.22,
+   "streak": 0.06,
+   "board_tone": 0.04,
+   "roughness": 0.52,
+   "specular": 0.2,
+   "flat_depth_in": 3.5,
+   "taper": 0.03,
+   "heart_radius_in": 30.0,
+   "fit": {
+    "median": [
+     0.82,
+     0.78,
+     0.725
+    ],
+    "p10": [
+     0.749,
+     0.678,
+     0.592
+    ],
+    "p90": [
+     0.851,
+     0.812,
+     0.753
+    ],
+    "max_err": 0.0005
+   },
+   "look": {
+    "median": [
+     0.82,
+     0.78,
+     0.725
+    ],
+    "p10": [
+     0.62,
+     0.57,
+     0.49
+    ],
+    "p90": [
+     0.91,
+     0.875,
+     0.82
+    ],
+    "source": "the client's own milled ash boards (shop photos, 26 Nov 2026: 'pretty white'; median 0.824 0.784 0.725 over 5 photos) and the Moth reel ash the client picked over the first library ash (0.80 0.765 0.71); pale cream, barely yellow"
+   },
+   "apex_soft": 0.6,
+   "ring_break": 0.6,
+   "ring_fade": 0.2,
+   "ring_jag": 0.006,
+   "streak_fine": 0.05,
+   "wander": 2.2,
+   "late_floor": 0.42,
+   "late_hue": [
+    0.72,
+    0.58,
+    0.38
+   ]
+  },
+  "white oak": {
+   "name": "white oak (Quercus alba), oiled",
+   "photo": {
+    "median": [
+     0.66,
+     0.53,
+     0.37
+    ],
+    "p10": [
+     0.57,
+     0.44,
+     0.29
+    ],
+    "p90": [
+     0.73,
+     0.61,
+     0.46
+    ],
+    "sap": [
+     0.74,
+     0.63,
+     0.48
+    ]
+   },
+   "refs": [
+    "wood-database.com white oak: flat-sawn (median 0.698 0.569 0.424) and quarter-sawn (0.624 0.490 0.329) samples; measured 26 Nov 2026"
+   ],
+   "albedo": {
+    "early": [
+     0.6844,
+     0.5523,
+     0.3857
+    ],
+    "late": [
+     0.5343,
+     0.4041,
+     0.2752
+    ],
+    "sap": [
+     0.76,
+     0.65,
+     0.5
+    ],
+    "sap_late": [
+     0.64,
+     0.53,
+     0.39
+    ]
+   },
+   "rings_per_in": 8.0,
+   "late_frac": 0.5,
+   "late_soft": 0.15,
+   "porosity": "ring",
+   "pores": 0.25,
+   "pore_scale": 0.8,
+   "rays": 0.35,
+   "end_dark": 0.25,
+   "streak": 0.06,
+   "board_tone": 0.04,
+   "roughness": 0.5,
+   "specular": 0.2,
+   "flat_depth_in": 4.0,
+   "taper": 0.03,
+   "heart_radius_in": 9.0,
+   "fit": {
+    "median": [
+     0.659,
+     0.529,
+     0.369
+    ],
+    "p10": [
+     0.569,
+     0.439,
+     0.302
+    ],
+    "p90": [
+     0.694,
+     0.561,
+     0.392
+    ],
+    "max_err": 0.0014
+   }
+  },
+  "red oak": {
+   "name": "red oak (Quercus rubra), oiled (colour not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.76,
+     0.57,
+     0.42
+    ],
+    "late": [
+     0.6,
+     0.41,
+     0.28
+    ],
+    "sap": [
+     0.8,
+     0.66,
+     0.5
+    ],
+    "sap_late": [
+     0.68,
+     0.53,
+     0.39
+    ]
+   },
+   "rings_per_in": 7.0,
+   "late_frac": 0.6,
+   "late_soft": 0.15,
+   "porosity": "ring",
+   "pores": 0.3,
+   "pore_scale": 0.9,
+   "rays": 0.25,
+   "end_dark": 0.25,
+   "streak": 0.06,
+   "board_tone": 0.04,
+   "roughness": 0.5,
+   "specular": 0.2,
+   "flat_depth_in": 4.0,
+   "taper": 0.03,
+   "heart_radius_in": 9.0
+  },
+  "cherry": {
+   "name": "black cherry (Prunus serotina), oiled, young (photo-measured on the Lie-Nielsen No.4 / No.7 tote and knob catalog photos)",
+   "photo": {
+    "median": [
+     0.847,
+     0.565,
+     0.298
+    ],
+    "p10": [
+     0.643,
+     0.38,
+     0.149
+    ],
+    "p90": [
+     0.914,
+     0.659,
+     0.388
+    ],
+    "sap": [
+     0.8,
+     0.66,
+     0.5
+    ],
+    "source": "Lie-Nielsen catalog photos 1-4B-Steelyoke_toescrew_1.jpg + 1-7_SteelYoke_1.jpg, tote+knob pixels eroded 4 px (tools-cad/ln-planes, 26 Nov 2026)"
+   },
+   "albedo": {
+    "early": [
+     0.8799,
+     0.5882,
+     0.3136
+    ],
+    "late": [
+     0.6454,
+     0.4269,
+     0.2211
+    ],
+    "sap": [
+     0.8,
+     0.66,
+     0.5
+    ],
+    "sap_late": [
+     0.7,
+     0.55,
+     0.4
+    ]
+   },
+   "rings_per_in": 7.0,
+   "late_frac": 0.35,
+   "late_soft": 0.3,
+   "porosity": "diffuse",
+   "pores": 0.06,
+   "pore_scale": 1.5,
+   "rays": 0.0,
+   "end_dark": 0.25,
+   "streak": 0.06,
+   "board_tone": 0.05,
+   "roughness": 0.45,
+   "specular": 0.2,
+   "flat_depth_in": 3.0,
+   "taper": 0.03,
+   "heart_radius_in": 6.0,
+   "fit": {
+    "median": [
+     0.847,
+     0.565,
+     0.298
+    ],
+    "p10": [
+     0.706,
+     0.467,
+     0.243
+    ],
+    "p90": [
+     0.894,
+     0.596,
+     0.318
+    ],
+    "max_err": 0.0003
+   }
+  },
+  "hard maple": {
+   "name": "hard maple (Acer saccharum), oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.88,
+     0.77,
+     0.61
+    ],
+    "late": [
+     0.78,
+     0.66,
+     0.5
+    ],
+    "sap": [
+     0.89,
+     0.79,
+     0.63
+    ],
+    "sap_late": [
+     0.8,
+     0.69,
+     0.53
+    ]
+   },
+   "rings_per_in": 9.0,
+   "late_frac": 0.3,
+   "late_soft": 0.3,
+   "porosity": "diffuse",
+   "pores": 0.03,
+   "pore_scale": 1.5,
+   "rays": 0.0,
+   "end_dark": 0.2,
+   "streak": 0.04,
+   "board_tone": 0.03,
+   "roughness": 0.45,
+   "specular": 0.2,
+   "flat_depth_in": 3.5,
+   "taper": 0.03,
+   "heart_radius_in": 30.0
+  },
+  "mahogany": {
+   "name": "mahogany, oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.58,
+     0.33,
+     0.22
+    ],
+    "late": [
+     0.46,
+     0.25,
+     0.16
+    ],
+    "sap": [
+     0.7,
+     0.5,
+     0.36
+    ],
+    "sap_late": [
+     0.6,
+     0.42,
+     0.3
+    ]
+   },
+   "rings_per_in": 4.0,
+   "late_frac": 0.3,
+   "late_soft": 0.35,
+   "porosity": "diffuse",
+   "pores": 0.12,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.25,
+   "streak": 0.08,
+   "board_tone": 0.05,
+   "roughness": 0.45,
+   "specular": 0.2,
+   "flat_depth_in": 5.0,
+   "taper": 0.03,
+   "heart_radius_in": 30.0
+  },
+  "sapele": {
+   "name": "sapele, oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.56,
+     0.32,
+     0.21
+    ],
+    "late": [
+     0.44,
+     0.24,
+     0.15
+    ],
+    "sap": [
+     0.7,
+     0.5,
+     0.36
+    ],
+    "sap_late": [
+     0.6,
+     0.42,
+     0.3
+    ]
+   },
+   "rings_per_in": 5.0,
+   "late_frac": 0.3,
+   "late_soft": 0.35,
+   "porosity": "diffuse",
+   "pores": 0.1,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.25,
+   "streak": 0.12,
+   "board_tone": 0.05,
+   "roughness": 0.45,
+   "specular": 0.2,
+   "flat_depth_in": 5.0,
+   "taper": 0.03,
+   "heart_radius_in": 30.0
+  },
+  "pine": {
+   "name": "eastern white pine, oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.86,
+     0.72,
+     0.5
+    ],
+    "late": [
+     0.7,
+     0.52,
+     0.32
+    ],
+    "sap": [
+     0.87,
+     0.74,
+     0.53
+    ],
+    "sap_late": [
+     0.72,
+     0.55,
+     0.35
+    ]
+   },
+   "rings_per_in": 6.0,
+   "late_frac": 0.3,
+   "late_soft": 0.25,
+   "porosity": "conifer",
+   "pores": 0.0,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.2,
+   "streak": 0.04,
+   "board_tone": 0.05,
+   "roughness": 0.55,
+   "specular": 0.2,
+   "flat_depth_in": 3.0,
+   "taper": 0.03,
+   "heart_radius_in": 6.0
+  },
+  "cedar": {
+   "name": "aromatic red cedar, oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.7,
+     0.46,
+     0.33
+    ],
+    "late": [
+     0.56,
+     0.34,
+     0.23
+    ],
+    "sap": [
+     0.84,
+     0.72,
+     0.52
+    ],
+    "sap_late": [
+     0.74,
+     0.6,
+     0.42
+    ]
+   },
+   "rings_per_in": 8.0,
+   "late_frac": 0.3,
+   "late_soft": 0.25,
+   "porosity": "conifer",
+   "pores": 0.0,
+   "pore_scale": 1.0,
+   "rays": 0.0,
+   "end_dark": 0.2,
+   "streak": 0.08,
+   "board_tone": 0.06,
+   "roughness": 0.55,
+   "specular": 0.2,
+   "flat_depth_in": 3.0,
+   "taper": 0.03,
+   "heart_radius_in": 4.0
+  },
+  "baltic birch": {
+   "name": "baltic birch plywood face veneer (rotary cut), oiled (not yet photo-measured)",
+   "photo": null,
+   "albedo": {
+    "early": [
+     0.86,
+     0.76,
+     0.6
+    ],
+    "late": [
+     0.78,
+     0.67,
+     0.51
+    ],
+    "sap": [
+     0.86,
+     0.76,
+     0.6
+    ],
+    "sap_late": [
+     0.78,
+     0.67,
+     0.51
+    ]
+   },
+   "rings_per_in": 6.0,
+   "late_frac": 0.3,
+   "late_soft": 0.35,
+   "porosity": "diffuse",
+   "pores": 0.02,
+   "pore_scale": 1.5,
+   "rays": 0.0,
+   "end_dark": 0.15,
+   "streak": 0.05,
+   "board_tone": 0.03,
+   "roughness": 0.55,
+   "specular": 0.2,
+   "flat_depth_in": 2.0,
+   "taper": 0.05,
+   "heart_radius_in": 40.0
+  }
+ },
+ "aliases": {
+  "black walnut": "walnut",
+  "white ash": "ash",
+  "oak": "white oak",
+  "maple": "hard maple",
+  "birch": "baltic birch",
+  "ply": "baltic birch"
+ },
+ "finishes": {
+  "oil": {
+   "albedo_gain": 1.0,
+   "roughness": null,
+   "note": "tung or Danish oil; the species colours above are oiled"
+  },
+  "raw": {
+   "albedo_gain": 1.12,
+   "desat": 0.25,
+   "roughness_add": 0.12,
+   "note": "planed, unfinished: paler and less saturated"
+  },
+  "char": {
+   "albedo": [
+    0.035,
+    0.032,
+    0.03
+   ],
+   "roughness": 0.72,
+   "note": "shou sugi ban / ebonised: the figure shows only in the bump"
+  }
+ },
+ "cuts": {
+  "flat": "plain/flat sawn: pith a few inches under the wide face. Cathedrals along the board, centred, running out to straight grain at both edges. Panels, case sides, tops, door leaves, drawer bottoms.",
+  "quarter": "quarter sawn: rings at 90 deg to the wide face, straight stripes (oak shows ray fleck). Drawer sides, quartered panels.",
+  "rift": "rift sawn: rings about 45 deg in the section, straight lines on all four faces. Legs, rails, stiles, aprons, frame members.",
+  "auto": "flat when the part is a board (thickness under a third of its width and width over 2.5 in), else rift"
+ },
+ "house": {
+  "card": {
+   "walnut": {
+    "gain": [
+     0.3774,
+     0.4065,
+     0.4255
+    ],
+    "median": [
+     0.424,
+     0.325,
+     0.259
+    ],
+    "err": 0.0035,
+    "card": "hardwood-furniture-cad"
+   },
+   "ash": {
+    "gain": [
+     0.5515,
+     0.5202,
+     0.4141
+    ],
+    "median": [
+     0.812,
+     0.776,
+     0.718
+    ],
+    "err": 0.0082,
+    "card": "hardwood-furniture-cad"
+   },
+   "white oak": {
+    "gain": [
+     0.349,
+     0.3391,
+     0.268
+    ],
+    "median": [
+     0.671,
+     0.533,
+     0.361
+    ],
+    "err": 0.0106,
+    "card": "hardwood-furniture-cad"
+   }
+  },
+  "onestudio": {
+   "walnut": {
+    "gain": [
+     0.456,
+     0.4825,
+     0.4859
+    ],
+    "median": [
+     0.427,
+     0.329,
+     0.259
+    ],
+    "err": 0.0005,
+    "studio": "reels/one-studio white room, finished frame"
+   },
+   "ash": {
+    "gain": [
+     0.7914,
+     0.6816,
+     0.4765
+    ],
+    "median": [
+     0.808,
+     0.773,
+     0.722
+    ],
+    "err": 0.0122,
+    "studio": "reels/one-studio white room, finished frame"
+   },
+   "white oak": {
+    "gain": [
+     0.477,
+     0.4615,
+     0.4321
+    ],
+    "median": [
+     0.655,
+     0.525,
+     0.373
+    ],
+    "err": 0.0051,
+    "studio": "reels/one-studio white room, finished frame"
+   }
+  }
+ }
+}
