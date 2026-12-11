@@ -1,7 +1,7 @@
 # Electronics, PCB, Embedded, STM32 & PLC
 ## الإلكترونيات وتصميم PCB والأنظمة المدمجة وPLC
 
-- **Skills Count:** 74
+- **Skills Count:** 72
 - **Selective Download (Sparse Checkout):**
   ```bash
   git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -15,6 +15,7 @@
 | [`audiovisual-equipment-installer`](./audiovisual-equipment-installer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of an audiovisual equipment installer/repairer — diagnosing an EDID or HDCP handshake failure between a s |
 | [`avionics-technician`](./avionics-technician/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of an avionics technician — chasing an intermittent nav/comm or autopilot fault that "checks good" on the |
 | [`battery-pack-and-runtime-planner`](./battery-pack-and-runtime-planner/SKILL.md) | `roman01la/embedded-electronics-skills` | REVIEW_SCRIPTS | Yes | Design or review battery-powered embedded systems from duty-cycle runtime through cell chemistry, series/parallel pack topology, protection/ |
+| [`brand-landingpage`](./brand-landingpage/SKILL.md) | `wshobson/agents` | PASS | No | You are a design consultant embedded in a developer's workflow. Your user has built a product, side project, or service and needs a landing  |
 | [`circuit-simulator`](./circuit-simulator/SKILL.md) | `captainluzik/oh-my-embedded` | PASS | No | (oh-my-embedded) Circuit simulation with ngspice. Power supply design, filter analysis, impedance matching, transient analysis. Requires ngs |
 | [`commercial-industrial-electronics-repairer`](./commercial-industrial-electronics-repairer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Commercial and Industrial Electronics Repairer — diagnosing a VFD fault trip on a production line, t |
 | [`component-sourcer`](./component-sourcer/SKILL.md) | `captainluzik/oh-my-embedded` | PASS | No | (oh-my-embedded) Electronic component search, BOM optimization, alternative parts finder. Searches JLCPCB/LCSC, Nexar/Octopart catalogs. |
@@ -50,9 +51,7 @@
 | [`kicad-cli`](./kicad-cli/SKILL.md) | `o2scale/electronics-agent-kit` | PASS | No | KiCad command-line interface expertise. Complete reference for schematic/PCB exports, DRC/ERC validation, manufacturing outputs, and automat |
 | [`kicad-core`](./kicad-core/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Mandatory foundation and entrypoint for KiCad 10 design tasks. Classifies the board regime (High-Current, High-Speed, Low-Power RF), dictate |
 | [`kicad-file-format`](./kicad-file-format/SKILL.md) | `o2scale/electronics-agent-kit` | PASS | No | KiCad S-expression file format expertise. Complete reference for reading and writing .kicad_sch (schematic) and .kicad_pcb (PCB) files. |
-| [`kicad-highcurrent`](./kicad-highcurrent/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Hardware engineering rules for high-current power distribution (PDN), ASIC Bitcoin miners, multi-phase synchronous buck converters, domino/c |
 | [`kicad-highspeed`](./kicad-highspeed/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Hardware engineering rules for high-speed digital buses, Ethernet (RMII/RGMII), magnetics, USB 2.0/3.0 differential pairs (90Ω/100Ω), return |
-| [`kicad-newpart`](./kicad-newpart/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Automated, hallucination-free generation and verification of new schematic symbols (.kicad_sym) and IPC-7351B PCB footprints (.kicad_mod) fr |
 | [`kicad-rf-lowpower`](./kicad-rf-lowpower/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Hardware engineering rules for RF circuits (LoRa, sub-GHz, 2.4GHz), antenna keepouts, 50Ω coplanar waveguides, solar MPPT battery management |
 | [`lark-cli-router`](./lark-cli-router/SKILL.md) | `Daymade/claude-code-skills` | REVIEW_SCRIPTS | Yes | Use this as the only model-visible Lark entry point. The CLI's embedded `lark-*` |
 | [`load-driver-thermal-safety`](./load-driver-thermal-safety/SKILL.md) | `roman01la/embedded-electronics-skills` | REVIEW_SCRIPTS | Yes | Design or review embedded power drivers for LEDs, relays, solenoids, heaters, motors, steppers, voice coils, audio, and other loads, includi |
@@ -66,7 +65,6 @@
 | [`pcb-designer`](./pcb-designer/SKILL.md) | `captainluzik/oh-my-embedded` | PASS | No | (oh-my-embedded) PCB design with KiCad. Schematic capture, component placement, trace routing, DRC, Gerber export, JLCPCB BOM. Requires KiCa |
 | [`pcb-routing-best-practices`](./pcb-routing-best-practices/SKILL.md) | `IxTechCrypto/kicad-skills` | PASS | No | Comprehensive PCB routing, component placement, spatial floorplanning, RF mixed-signal architecture, and DFM rules based on Phil's Lab (STRF |
 | [`pcb-stackup-materials-engineer`](./pcb-stackup-materials-engineer/SKILL.md) | `roman01la/embedded-electronics-skills` | REVIEW_SCRIPTS | Yes | Engineer or review multilayer PCB stack-ups, laminate and prepreg constructions, controlled impedance, loss, glass-weave skew, thickness tol |
-| [`photopea-embedded-editor`](./photopea-embedded-editor/SKILL.md) | `local-baseline` | PASS | No | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and the full Photosho |
 | [`platformio`](./platformio/SKILL.md) | `o2scale/electronics-agent-kit` | PASS | No | PlatformIO embedded development platform expertise. Project setup, configuration, building, debugging, and library management for Arduino, E |
 | [`plc-program-design`](./plc-program-design/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machi |
 | [`plc-skill`](./plc-skill/SKILL.md) | `MIGO-OvO/plc-skill` | REVIEW_SCRIPTS | Yes | Vendor-aware PLC engineering skill for IEC 61131-3 logic design, review, debugging, refactoring, and documentation routing. |

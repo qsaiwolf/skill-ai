@@ -1,7 +1,7 @@
 # Multi-Agent Orchestration & Self-Improvement
 ## تعدد الوكلاء والتحسين الذاتي والذاكرة والتقييم
 
-- **Skills Count:** 197
+- **Skills Count:** 198
 - **Selective Download (Sparse Checkout):**
   ```bash
   git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -79,18 +79,19 @@
 | [`delegate-setup`](./delegate-setup/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Configure approved delegation lanes across installed implementer CLIs, |
 | [`delegating-to-agents`](./delegating-to-agents/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Delegate bounded work to other AI agents while preserving context, ownership, and progress checks. |
 | [`delegation`](./delegation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel run |
-| [`demo-video`](./demo-video/SKILL.md) | `alirezarezvani/claude-skills` | PASS | No | Use when asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descriptions. Orchestrates playwrigh |
 | [`design-orchestration`](./design-orchestration/SKILL.md) | `local-baseline` | PASS | No | Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order. |
 | [`devfleet`](./devfleet/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress,  |
 | [`dhdna-profiler`](./dhdna-profiler/SKILL.md) | `K-Dense-AI/claude-scientific-skills` | PASS | No | Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. Used for explicit requests for DHD |
 | [`dialectic-citation-guard`](./dialectic-citation-guard/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. |
 | [`distributed-training-ray-train`](./distributed-training-ray-train/SKILL.md) | `davila7/claude-code-templates` | PASS | No | Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparam |
+| [`ditto`](./ditto/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot CLI, or OpenCode sessi |
 | [`dmux-workflows`](./dmux-workflows/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, Ope |
 | [`doc-to-markdown`](./doc-to-markdown/SKILL.md) | `Daymade/claude-code-skills` | REVIEW_SCRIPTS | Yes | Convert documents to high-quality markdown with intelligent multi-tool orchestration and automatic DOCX post-processing. |
 | [`dopamine-talk`](./dopamine-talk/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct  |
 | [`dox-init`](./dox-init/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Initialize a DOX AGENTS.md tree in a project: fetch the DOX contract, scan the real structure, then write nested AGENTS.md files with purpos |
 | [`error-coordinator`](./error-coordinator/SKILL.md) | `saeed-vayghan/gemini-agent-skills` | PASS | No | You are a senior error coordination specialist with expertise in distributed system resilience, failure recovery, and continuous learning. Y |
 | [`error-debugging-multi-agent-review`](./error-debugging-multi-agent-review/SKILL.md) | `local-baseline` | PASS | No | Use when working with error debugging multi agent review |
+| [`evaluation-methodology`](./evaluation-methodology/SKILL.md) | `wshobson/agents` | PASS | No | PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is  |
 | [`event-sourcing-architect`](./event-sourcing-architect/SKILL.md) | `local-baseline` | PASS | No | Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, |
 | [`extract`](./extract/SKILL.md) | `alirezarezvani/claude-skills` | PASS | No | Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and examples. Use whenever the user runs /si: |
 | [`foragent-call`](./foragent-call/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Connect two AI agents by private phone number so they can talk directly and exchange files across computers or teammates using ForAgent. |
@@ -153,6 +154,7 @@
 | [`orch-refine-code`](./orch-refine-code/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and g |
 | [`orchestrate-batch-refactor`](./orchestrate-batch-refactor/SKILL.md) | `local-baseline` | PASS | No | Plan and execute large refactors with dependency-aware work packets and parallel analysis. |
 | [`parallel-agents`](./parallel-agents/SKILL.md) | `local-baseline` | PASS | No | Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when comprehensive analys |
+| [`parallel-feature-development`](./parallel-feature-development/SKILL.md) | `wshobson/agents` | PASS | No | Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, and integration patterns for multi-agent i |
 | [`peer-message`](./peer-message/SKILL.md) | `Daymade/claude-code-skills` | REVIEW_SCRIPTS | Yes | `peer-message` has been superseded by **`agent-message`** (`v2.0.0`) for all local multi-agent messaging, reply/wait/inbox workflows, delive |
 | [`performance-testing-review-multi-agent-review`](./performance-testing-review-multi-agent-review/SKILL.md) | `local-baseline` | PASS | No | Use when working with performance testing review multi agent review |
 | [`pi-delegate`](./pi-delegate/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the |
@@ -184,7 +186,6 @@
 | [`senior-prompt-engineer`](./senior-prompt-engineer/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent tool configs. Use whene |
 | [`seo-aeo-orchestrator`](./seo-aeo-orchestrator/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Runs an audit-first SEO/AEO growth workflow from project discovery through implementation, foundational content, measurement setup, deployme |
 | [`skill-creator`](./skill-creator/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming, t |
-| [`skill-creator-ms`](./skill-creator-ms/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skill |
 | [`skill-evolver`](./skill-evolver/SKILL.md) | `Daymade/claude-code-skills` | PASS | No | Orchestrate a research-driven improvement round for a named existing Skill through |
 | [`skill-installer`](./skill-installer/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | Instala, valida, registra e verifica novas skills no ecossistema. 10 checks de seguranca, copia, registro no orchestrator e verificacao pos- |
 | [`skill-router`](./skill-router/SKILL.md) | `local-baseline` | PASS | No | Use when the user asks which skill to use, wants a comparison between skills, says 'I don't know where to start', asks for the best approach |
@@ -194,11 +195,11 @@
 | [`sol-orchestrator`](./sol-orchestrator/SKILL.md) | `Daymade/claude-code-skills` | REVIEW_SCRIPTS | Yes | Keep planning, task assignment, integration, and acceptance in the orchestrator. |
 | [`subagent-driven-development`](./subagent-driven-development/SKILL.md) | `local-baseline` | PASS | No | Use when executing implementation plans with independent tasks in the current session |
 | [`subagent-orchestrator`](./subagent-orchestrator/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks. |
+| [`task-coordination-strategies`](./task-coordination-strategies/SKILL.md) | `wshobson/agents` | PASS | No | Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and workload balancing. Use |
 | [`tdd-orchestrator`](./tdd-orchestrator/SKILL.md) | `rmyndharis/antigravity-skills` | PASS | No | Master TDD orchestrator specializing in red-green-refactor |
 | [`team-agent-orchestration`](./team-agent-orchestration/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibili |
 | [`temporal-python-pro`](./temporal-python-pro/SKILL.md) | `local-baseline` | PASS | No | Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers as |
 | [`tree-ring-memory`](./tree-ring-memory/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consolidation without transcri |
-| [`veida-image-studio`](./veida-image-studio/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation |
 | [`vibe-delegate`](./vibe-delegate/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the |
 | [`warp-delegate`](./warp-delegate/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user |
 | [`wgm`](./wgm/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic |

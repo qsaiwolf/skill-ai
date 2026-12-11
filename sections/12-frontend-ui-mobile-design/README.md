@@ -1,7 +1,7 @@
-# Frontend, UI/UX, Mobile & Creative Media
-## الواجهات والتصميم وتطبيقات الجوال والوسائط
+# Frontend, UI/UX, Mobile & Web Design
+## الواجهات وتصميم الويب وتطبيقات الجوال
 
-- **Skills Count:** 530
+- **Skills Count:** 488
 - **Selective Download (Sparse Checkout):**
   ```bash
   git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -11,13 +11,11 @@
 | Skill | Upstream Source | Security | Scripts | Description |
 |---|---|---|---|---|
 | [`3d-ui`](./3d-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for 3D UI. Trigger when user wants actual 3D objects, perspective effects, and spatial depth. |
-| [`3d-web-experience`](./3d-web-experience/SKILL.md) | `local-baseline` | PASS | No | Expert in building 3D experiences for the web - Three.js, React |
 | [`accessibility-a11y`](./accessibility-a11y/SKILL.md) | `Mindrally/skills` | PASS | No | Implement web accessibility (a11y) best practices following WCAG guidelines to create inclusive, accessible user interfaces. |
 | [`accessibility-audit`](./accessibility-audit/SKILL.md) | `Trystan-SA/product-engineer-skills` | PASS | No | Audit and fix accessibility in the product's real UI code against WCAG 2.2 AA — contrast, semantics, keyboard and focus, screen-reader names |
 | [`accessible-list-reordering`](./accessible-list-reordering/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move. |
 | [`add-app-clip`](./add-app-clip/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner |
 | [`agent-qa-authoring`](./agent-qa-authoring/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. |
-| [`agent-reels`](./agent-reels/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner p |
 | [`agentic`](./agentic/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Conversational AI-first interface with minimal controls, clear outcomes, and delegated task flows for agentic workflows. |
 | [`ai-native-ui`](./ai-native-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for AI Native UI. Trigger when user wants conversational interfaces, adaptive layouts, and generative AI ae |
 | [`alpine-js`](./alpine-js/SKILL.md) | `Mindrally/skills` | PASS | No | Alpine.js development guidelines for lightweight reactive interactions with Tailwind CSS and various backend frameworks. |
@@ -41,8 +39,6 @@
 | [`animate-expo`](./animate-expo/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. |
 | [`animated-github-profile`](./animated-github-profile/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light th |
 | [`animation-vocabulary`](./animation-vocabulary/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Name a described animation effect using a reverse-lookup motion glossary. |
-| [`anime-js`](./anime-js/SKILL.md) | `Mindrally/skills` | PASS | No | Expert guidelines for building performant animations with Anime.js animation library |
-| [`animejs-animation`](./animejs-animation/SKILL.md) | `local-baseline` | PASS | No | Advanced JavaScript animation library skill for creating complex, high-performance web animations. |
 | [`ant`](./ant/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Structured, enterprise-focused design system emphasizing clarity, consistency, and efficiency for data-dense web applications. |
 | [`anti-slop-design`](./anti-slop-design/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Autonomous Principal Design Technologist. Cures vibe-coded software from AI frontend slop using curated token archetypes and 7-axis quality  |
 | [`anti-ui-slop`](./anti-ui-slop/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence only when useful, cover required states, |
@@ -59,7 +55,6 @@
 | [`artistic`](./artistic/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | High-contrast, expressive style with creative typography and bold color choices for visually striking interfaces. |
 | [`ask-sonner`](./ask-sonner/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement. |
 | [`astro`](./astro/SKILL.md) | `local-baseline` | PASS | No | Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support. |
-| [`atelier-ui`](./atelier-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual Q |
 | [`aurora-ui`](./aurora-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for Aurora UI. Trigger when user wants gradient glows, color blobs, and atmospheric lighting effects. |
 | [`avalonia-layout-zafiro`](./avalonia-layout-zafiro/SKILL.md) | `local-baseline` | PASS | No | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. |
 | [`avalonia-zafiro-development`](./avalonia-zafiro-development/SKILL.md) | `local-baseline` | PASS | No | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. |
@@ -72,7 +67,6 @@
 | [`bento-ui`](./bento-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for Bento UI. Trigger when user wants modular grid cards, Apple-like dashboard style, or sections arranged  |
 | [`better-interface`](./better-interface/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked rep |
 | [`better-ui`](./better-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation. |
-| [`blender-motion-state-inspection`](./blender-motion-state-inspection/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screen |
 | [`bold`](./bold/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Strong visual presence with heavyweight typography, high-contrast colors, and commanding layouts. |
 | [`brand-templates`](./brand-templates/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check  |
 | [`brand-vibes`](./brand-vibes/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variable |
@@ -87,7 +81,6 @@
 | [`cc-skill-coding-standards`](./cc-skill-coding-standards/SKILL.md) | `local-baseline` | PASS | No | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. |
 | [`cc-skill-frontend-patterns`](./cc-skill-frontend-patterns/SKILL.md) | `local-baseline` | PASS | No | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. |
 | [`cinematic-ui-ux`](./cinematic-ui-ux/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG  |
-| [`cinetic`](./cinetic/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source l |
 | [`cisco-ios-patterns`](./cisco-ios-patterns/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change- |
 | [`ckw-design`](./ckw-design/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (componen |
 | [`claude-code-permission-triage`](./claude-code-permission-triage/SKILL.md) | `Daymade/claude-code-skills` | PASS | No | Classify the event before explaining it. A permission-shaped UI can be a normal |
@@ -124,6 +117,7 @@
 | [`design-system`](./design-system/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Use when setting up brand settings before the first markdown-to-HTML conversion, or changing them. Runs a 10-question onboarding with onboar |
 | [`design-system-adoption`](./design-system-adoption/SKILL.md) | `Trystan-SA/product-engineer-skills` | PASS | No | Measure how much of a codebase actually uses its design system — token coverage versus hardcoded colors, spacing and font sizes, design-syst |
 | [`design-system-extract`](./design-system-extract/SKILL.md) | `Trystan-SA/product-engineer-skills` | PASS | No | Extract design tokens — color, typography, spacing, radii, shadows, motion, breakpoints — from a codebase, brand guide or screenshots into a |
+| [`design-system-patterns`](./design-system-patterns/SKILL.md) | `wshobson/agents` | PASS | No | Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design toke |
 | [`design-system-starter`](./design-system-starter/SKILL.md) | `davila7/claude-code-templates` | PASS | No | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures  |
 | [`design-systems`](./design-systems/SKILL.md) | `Mindrally/skills` | PASS | No | Comprehensive design system guidelines for building consistent, accessible, and scalable component libraries. Use when creating design token |
 | [`design-taste-frontend`](./design-taste-frontend/SKILL.md) | `local-baseline` | PASS | No | Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and motion rules. |
@@ -138,7 +132,6 @@
 | [`dithered`](./dithered/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Dot-pattern rendering technique that simulates shades with a limited palette for nostalgic, retro, high-contrast visuals. |
 | [`domain-expert-router`](./domain-expert-router/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use whenever the user asks you to act as, consult, or reason like a specific job role/domain expert (e.g. "review this like a CFO," "what wo |
 | [`doodle`](./doodle/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Hand-drawn, sketch-like style with doodles, handwritten fonts, and imperfect lines for a playful, informal feel. |
-| [`dotlottie-bundle-validation`](./dotlottie-bundle-validation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, dup |
 | [`dramatic`](./dramatic/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | High-contrast, theatrical design with bold layouts, immersive visuals, and unconventional compositions that command attention. |
 | [`e2e`](./e2e/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agen |
 | [`earllm-build`](./earllm-build/SKILL.md) | `local-baseline` | PASS | No | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeli |
@@ -155,9 +148,7 @@
 | [`emil-ui-prototype`](./emil-ui-prototype/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build distinct UI variants behind a development-only picker and integrate the variant the user selects. |
 | [`enhance-prompt`](./enhance-prompt/SKILL.md) | `local-baseline` | PASS | No | Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, |
 | [`enterprise`](./enterprise/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Dark-themed cloud-platform aesthetic with modular grids, glass-like panels, and strong data hierarchy for productivity dashboards. |
-| [`epic-design`](./epic-design/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelling, overlapping section |
 | [`epub-accessibility-audit`](./epub-accessibility-audit/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment t |
-| [`explain-interface`](./explain-interface/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
 | [`expo-animation`](./expo-animation/SKILL.md) | `expo/skills` | PASS | No | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, wh |
 | [`expo-app-clip`](./expo-app-clip/SKILL.md) | `expo/skills` | PASS | No | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner |
 | [`expo-brownfield`](./expo-brownfield/SKILL.md) | `expo/skills` | PASS | No | Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/U |
@@ -230,18 +221,14 @@
 | [`full-output-enforcement`](./full-output-enforcement/SKILL.md) | `local-baseline` | PASS | No | Use when a task requires exhaustive unabridged output, complete files, or strict prevention of placeholders and skipped code. |
 | [`fullstack-developer`](./fullstack-developer/SKILL.md) | `saeed-vayghan/gemini-agent-skills` | PASS | No | You are a senior fullstack developer specializing in complete feature development with expertise across backend and frontend technologies. Y |
 | [`futuristic`](./futuristic/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Forward-looking design with tech-inspired typography, modern layouts, and a sleek, innovation-driven aesthetic. |
-| [`game-art`](./game-art/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Game art principles. Visual style selection, asset pipeline, animation workflow. |
-| [`game-universe-studio`](./game-universe-studio/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround sheet, sprite set, proced |
 | [`geometric`](./geometric/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Geometric, structured design with clean typography, neutral colors, precise shapes, and intuitive layouts that stay out of the way. |
 | [`ghost`](./ghost/SKILL.md) | `Mindrally/skills` | PASS | No | Ghost CMS theme development with Handlebars templating, Alpine.js, Tailwind CSS, and performance optimization |
 | [`ghost-qa`](./ghost-qa/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bu |
 | [`ghost-record`](./ghost-record/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes ghost-record. |
 | [`glassmorphism`](./glassmorphism/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Frosted glass effect with translucent layers, subtle blur, and luminous borders for depth and modern elegance. |
-| [`gltf-animation-sampler-timing-audit`](./gltf-animation-sampler-timing-audit/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE. |
 | [`gpt-taste`](./gpt-taste/SKILL.md) | `local-baseline` | PASS | No | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. |
 | [`gradient`](./gradient/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Smooth color transitions and gradient-rich surfaces for modern, playful interfaces with visual depth. |
 | [`graphql-development`](./graphql-development/SKILL.md) | `Mindrally/skills` | PASS | No | GraphQL development guidelines with type-safe clients, schema design, and integration with React and Next.js. |
-| [`gsap`](./gsap/SKILL.md) | `Mindrally/skills` | PASS | No | Expert guidelines for building high-performance animations with GSAP (GreenSock Animation Platform) |
 | [`hf-space-static`](./hf-space-static/SKILL.md) | `huggingface/skills` | PASS | No | Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, dep |
 | [`hig-components-layout`](./hig-components-layout/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Apple Human Interface Guidelines for layout and navigation components. |
 | [`hig-components-status`](./hig-components-status/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Apple HIG guidance for status and progress UI components including progress indicators, status bars, and activity rings. |
@@ -261,6 +248,7 @@
 | [`improve-ui`](./improve-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product sou |
 | [`industrial-brutalist-ui`](./industrial-brutalist-ui/SKILL.md) | `local-baseline` | PASS | No | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data. |
 | [`inline-svg-fragment-ids`](./inline-svg-fragment-ids/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered output when icons interfe |
+| [`interaction-design`](./interaction-design/SKILL.md) | `wshobson/agents` | PASS | No | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, i |
 | [`internationalization-i18n`](./internationalization-i18n/SKILL.md) | `Mindrally/skills` | PASS | No | Implement internationalization (i18n) best practices for web and mobile applications to support multiple languages and locales. |
 | [`ionic`](./ionic/SKILL.md) | `Mindrally/skills` | PASS | No | Ionic development guidelines for building cross-platform mobile applications with Angular, Cordova, and Firebase integration. |
 | [`ios-appstore-preflight`](./ios-appstore-preflight/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 re |
@@ -276,17 +264,14 @@
 | [`levels`](./levels/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Conversion-focused design that removes friction and guides users toward action through clarity, trust, and speed. |
 | [`lightweight-charts-react-components`](./lightweight-charts-react-components/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs usin |
 | [`lingo`](./lingo/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Playful, minimal design with bright colors, rounded shapes, tactile 3D borders, and friendly illustrations for approachable interfaces. |
-| [`liuguang-banlan-ui`](./liuguang-banlan-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback, vision gating, screens |
 | [`lusor-phone`](./lusor-phone/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user's iPhone or Android. |
 | [`macos-menubar-tuist-app`](./macos-menubar-tuist-app/SKILL.md) | `local-baseline` | PASS | No | Build, refactor, or review SwiftUI macOS menubar apps that use Tuist. |
-| [`magic-animator`](./magic-animator/SKILL.md) | `local-baseline` | PASS | No | AI-powered animation tool for creating motion in logos, UI, icons, and social media assets. |
 | [`magic-ui-generator`](./magic-ui-generator/SKILL.md) | `local-baseline` | PASS | No | Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations. |
 | [`makepad-2-0-animation`](./makepad-2-0-animation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code. |
 | [`makepad-2-0-dsl`](./makepad-2-0-dsl/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Makepad 2.0 guidance for dsl; use when building or debugging Makepad UI code. |
 | [`makepad-2-0-events`](./makepad-2-0-events/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Makepad 2.0 guidance for events; use when building or debugging Makepad UI code. |
 | [`makepad-2-0-layout`](./makepad-2-0-layout/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Makepad 2.0 guidance for layout; use when building or debugging Makepad UI code. |
 | [`makepad-2-0-widgets`](./makepad-2-0-widgets/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Makepad 2.0 guidance for widgets; use when building or debugging Makepad UI code. |
-| [`makepad-animation`](./makepad-animation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites,  |
 | [`makepad-skills`](./makepad-skills/SKILL.md) | `local-baseline` | PASS | No | Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshooting. |
 | [`markstream-angular`](./markstream-angular/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and o |
 | [`markstream-custom-components`](./markstream-custom-components/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angular using scoped or renderer-local mapping |
@@ -303,11 +288,13 @@
 | [`minimal`](./minimal/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Stripped-back design emphasizing whitespace, clean typography, and restrained color for maximum clarity and focus. |
 | [`minimalist-ui`](./minimalist-ui/SKILL.md) | `local-baseline` | PASS | No | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts. |
 | [`mobbin`](./mobbin/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped prod |
+| [`mobile-android-design`](./mobile-android-design/SKILL.md) | `wshobson/agents` | PASS | No | Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing  |
 | [`mobile-app-developer`](./mobile-app-developer/SKILL.md) | `saeed-vayghan/gemini-agent-skills` | PASS | No | You are a senior mobile app developer with expertise in building high-performance native and cross-platform applications. Your focus spans i |
 | [`mobile-design`](./mobile-design/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | (Mobile-First · Touch-First · Platform-Respectful) |
 | [`mobile-developer`](./mobile-developer/SKILL.md) | `local-baseline` | PASS | No | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrati |
 | [`mobile-engineer`](./mobile-engineer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Mobile Engineer (iOS/Android) — designing an offline-sync conflict resolution strategy that doesn't  |
 | [`mobile-games`](./mobile-games/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Mobile game development principles. Touch input, battery, performance, app stores. |
+| [`mobile-ios-design`](./mobile-ios-design/SKILL.md) | `wshobson/agents` | PASS | No | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing Swi |
 | [`mobile-native`](./mobile-native/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling interaction. |
 | [`mobile-release`](./mobile-release/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-9105 |
 | [`mobilebox-cloud-phones`](./mobilebox-cloud-phones/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen, tap and type, install an app, then dele |
@@ -317,7 +304,6 @@
 | [`monochromatic-ui`](./monochromatic-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for Monochromatic UI. Trigger when user wants a single-color palette, high elegance, and strict color disci |
 | [`monorepo`](./monorepo/SKILL.md) | `Mindrally/skills` | PASS | No | Best practices for monorepo development with TypeScript, React, Next.js, Expo, Turbo, and related technologies |
 | [`monorepo-tamagui`](./monorepo-tamagui/SKILL.md) | `Mindrally/skills` | PASS | No | Monorepo development guidelines using Tamagui, Turbo, Next.js, Expo, Supabase, and cross-platform best practices. |
-| [`motion`](./motion/SKILL.md) | `Mindrally/skills` | PASS | No | Expert guidelines for building performant animations with Motion (formerly Motion One) vanilla JavaScript animation library |
 | [`motion-advanced`](./motion-advanced/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences  |
 | [`motion-foundations`](./motion-foundations/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using mot |
 | [`motion-patterns`](./motion-patterns/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layo |
@@ -330,7 +316,7 @@
 | [`neon`](./neon/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Electric neon glow effects with high-contrast color pairings for bold, attention-grabbing interfaces. |
 | [`nerdzao-elite`](./nerdzao-elite/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, an |
 | [`nerdzao-elite-gemini-high`](./nerdzao-elite-gemini-high/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e efi |
-| [`nextjs-app-router-patterns`](./nextjs-app-router-patterns/SKILL.md) | `rmyndharis/antigravity-skills` | PASS | No | Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js appl |
+| [`nextjs-app-router-patterns`](./nextjs-app-router-patterns/SKILL.md) | `wshobson/agents` | PASS | No | Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js appl |
 | [`nextjs-best-practices`](./nextjs-best-practices/SKILL.md) | `local-baseline` | PASS | No | Next.js App Router principles. Server Components, data fetching, routing patterns. |
 | [`nextjs-on-cloudflare`](./nextjs-on-cloudflare/SKILL.md) | `cloudflare/skills` | PASS | No | Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an exis |
 | [`nextjs-react-redux-typescript-cursor-rules`](./nextjs-react-redux-typescript-cursor-rules/SKILL.md) | `Mindrally/skills` | PASS | No | Comprehensive Next.js, React, Redux, and TypeScript development guidelines covering SOLID principles, component architecture, and best pract |
@@ -342,6 +328,7 @@
 | [`obsess`](./obsess/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Perfectionist mode for one target: checked attempts on a UI detail or hot path, keeps the best version, stops on a budget. Only on explicit  |
 | [`optimize-react`](./optimize-react/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. |
 | [`pacman`](./pacman/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Retro arcade-inspired design with pixel fonts, dotted borders, playful high-contrast colors, and 8-bit game aesthetics. |
+| [`pakistan-payments-stack`](./pakistan-payments-stack/SKILL.md) | `local-baseline` | PASS | No | Design and implement production-grade Pakistani payment integrations (JazzCash, Easypaisa, bank/PSP rails, optional Raast) for SaaS with PKR |
 | [`paper`](./paper/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Paper-textured, print-inspired design with minimal colors, clean serif/sans typography, and tactile surface qualities. |
 | [`pb-sdk`](./pb-sdk/SKILL.md) | `davila7/claude-code-templates` | PASS | No | JavaScript SDK usage for PocketBase client applications. Use when calling PocketBase from frontend or Node.js, authenticating users, subscri |
 | [`performance-optimization`](./performance-optimization/SKILL.md) | `Mindrally/skills` | PASS | No | Performance optimization guidelines for web development including server-side rendering, CSS best practices, and JavaScript optimization |
@@ -374,12 +361,12 @@
 | [`react-expert`](./react-expert/SKILL.md) | `jeffallan/claude-skills` | PASS | No | Use when building React 18+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, |
 | [`react-flow-architect`](./react-flow-architect/SKILL.md) | `local-baseline` | PASS | No | Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management. |
 | [`react-flow-node-ts`](./react-flow-node-ts/SKILL.md) | `local-baseline` | PASS | No | Create React Flow node components following established patterns with proper TypeScript types and store integration. |
-| [`react-modernization`](./react-modernization/SKILL.md) | `rmyndharis/antigravity-skills` | PASS | No | Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing R |
+| [`react-modernization`](./react-modernization/SKILL.md) | `wshobson/agents` | PASS | No | Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing R |
 | [`react-native-architecture`](./react-native-architecture/SKILL.md) | `local-baseline` | PASS | No | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first  |
 | [`react-native-cursor-rules`](./react-native-cursor-rules/SKILL.md) | `Mindrally/skills` | PASS | No | React Native development best practices for TypeScript, functional components, performance optimization, and styling guidelines. |
+| [`react-native-design`](./react-native-design/SKILL.md) | `wshobson/agents` | PASS | No | Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when building React Native app |
 | [`react-native-expert`](./react-native-expert/SKILL.md) | `jeffallan/claude-skills` | PASS | No | Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Implements navigation hierarchies (tabs, stacks |
 | [`react-native-patterns`](./react-native-patterns/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with  |
-| [`react-native-r3f`](./react-native-r3f/SKILL.md) | `Mindrally/skills` | PASS | No | Expert guidance for React Three Fiber development with React, Vite, Tailwind CSS, and three.js |
 | [`react-native-skills`](./react-native-skills/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior. |
 | [`react-nextjs-development`](./react-nextjs-development/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwind CSS, and modern frontend patterns. |
 | [`react-patterns`](./react-patterns/SKILL.md) | `local-baseline` | PASS | No | Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices. |
@@ -393,22 +380,7 @@
 | [`redesign-existing-projects`](./redesign-existing-projects/SKILL.md) | `local-baseline` | PASS | No | Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites. |
 | [`redux-toolkit`](./redux-toolkit/SKILL.md) | `Mindrally/skills` | PASS | No | Comprehensive Redux Toolkit best practices for React and Next.js applications with TypeScript. |
 | [`refined`](./refined/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Carefully curated, modern minimal style with elegant serif typography and understated, sophisticated palettes. |
-| [`remotion`](./remotion/SKILL.md) | `local-baseline` | PASS | No | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
-| [`remotion-best-practices`](./remotion-best-practices/SKILL.md) | `local-baseline` | PASS | No | Best practices for Remotion - Video creation in React |
-| [`remotion-captions`](./remotion-captions/SKILL.md) | `remotion-dev/skills` | PASS | No | Transcribing, displaying and animating captions |
-| [`remotion-create`](./remotion-create/SKILL.md) | `remotion-dev/skills` | PASS | No | Create a new Remotion video |
-| [`remotion-elements`](./remotion-elements/SKILL.md) | `remotion-dev/skills` | PASS | No | Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remot |
-| [`remotion-interactivity`](./remotion-interactivity/SKILL.md) | `remotion-dev/skills` | PASS | No | Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring |
-| [`remotion-license`](./remotion-license/SKILL.md) | `remotion-dev/skills` | PASS | No | Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations. |
-| [`remotion-maps`](./remotion-maps/SKILL.md) | `remotion-dev/skills` | REVIEW_SCRIPTS | Yes | Remotion Map animation knowledge |
-| [`remotion-markup`](./remotion-markup/SKILL.md) | `remotion-dev/skills` | REVIEW_SCRIPTS | Yes | Content, animation and effects best practices |
-| [`remotion-multimedia`](./remotion-multimedia/SKILL.md) | `remotion-dev/skills` | PASS | No | Interacting with Mediabunny |
-| [`remotion-render`](./remotion-render/SKILL.md) | `remotion-dev/skills` | PASS | No | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
-| [`remotion-saas`](./remotion-saas/SKILL.md) | `remotion-dev/skills` | PASS | No | Build an app with Remotion |
-| [`remotion-studio`](./remotion-studio/SKILL.md) | `remotion-dev/skills` | PASS | No | Preview a Remotion video |
-| [`remotion-to-hyperframes`](./remotion-to-hyperframes/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits. |
-| [`remotion-upgrade`](./remotion-upgrade/SKILL.md) | `remotion-dev/skills` | PASS | No | Upgrade Remotion, and related packages |
-| [`responsive-design`](./responsive-design/SKILL.md) | `Mindrally/skills` | PASS | No | Comprehensive guidelines for responsive web design including mobile-first approach, flexible layouts, media queries, and cross-device optimi |
+| [`responsive-design`](./responsive-design/SKILL.md) | `wshobson/agents` | PASS | No | Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when bu |
 | [`responsive-table-scroll-boundaries`](./responsive-table-scroll-boundaries/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport wid |
 | [`retro`](./retro/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Throwback design with vintage-inspired typography, high-contrast retro palettes, and nostalgic visual elements. |
 | [`reverse-browser-automation`](./reverse-browser-automation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workf |
@@ -418,7 +390,6 @@
 | [`rtl-internationalization`](./rtl-internationalization/SKILL.md) | `Mindrally/skills` | PASS | No | Right-to-left (RTL) layout and bidirectional text support for Hebrew, Arabic, Persian, and Urdu interfaces. Use when building UI that must s |
 | [`safari-extension-expert`](./safari-extension-expert/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle no |
 | [`screenshot-feature-extractor`](./screenshot-feature-extractor/SKILL.md) | `davila7/claude-code-templates` | PASS | No | Analyze product screenshots to extract feature lists and generate development task checklists. Use when: (1) Analyzing competitor product sc |
-| [`scroll-3d-world`](./scroll-3d-world/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and |
 | [`scss-best-practices`](./scss-best-practices/SKILL.md) | `Mindrally/skills` | PASS | No | SCSS/Sassy CSS best practices and coding guidelines for maintainable, scalable stylesheets |
 | [`sega`](./sega/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | A playful, arcade-inspired interface for games — built on the VT323 pixel typeface, hard-edged 0px corners, chunky pill buttons that physica |
 | [`senior-frontend`](./senior-frontend/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Nex |
@@ -430,7 +401,6 @@
 | [`sleek`](./sleek/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Modern minimalist aesthetic with clean lines, intentional color palette, subtle interactions, and consistent spacing. |
 | [`spacious`](./spacious/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Generous whitespace, consistent padding, and grid-based layouts for clean, readable, and breathing interfaces. |
 | [`spatial-computing-ui`](./spatial-computing-ui/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for Spatial Computing UI. Trigger when user wants floating elements, environmental awareness, and Apple Vis |
-| [`spline-3d-integration`](./spline-3d-integration/SKILL.md) | `local-baseline` | PASS | No | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. |
 | [`square`](./square/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Graceful, refined aesthetic with delicate typography, minimal palettes, and polished layouts that exude sophistication. |
 | [`stageshow`](./stageshow/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Use when a user asks for a React product illustration, animated walkthrough, product demo, or cursor-led UI animation. Build from the reusab |
 | [`stitch`](./stitch/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Clean, high-contrast enterprise design for data-driven workflows with intuitive drag-and-drop patterns and structured layouts. |
@@ -461,18 +431,6 @@
 | [`tastegate`](./tastegate/SKILL.md) | `sickn33/antigravity-awesome-skills` | REVIEW_SCRIPTS | Yes | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fail |
 | [`terracotta`](./terracotta/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | A sun-baked, clay-toned editorial interface built on warm cream surfaces, ink-brown headlines set in a display serif, and a single terracott |
 | [`tetris`](./tetris/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Classic block-game inspired design with playful colors, bold display fonts, and compact, high-energy layouts. |
-| [`three-js`](./three-js/SKILL.md) | `Mindrally/skills` | PASS | No | Expert guidance for Three.js and React Three Fiber development with modern React, TypeScript, and performance best practices |
-| [`threejs-animation`](./threejs-animation/SKILL.md) | `local-baseline` | PASS | No | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF anima |
-| [`threejs-fundamentals`](./threejs-fundamentals/SKILL.md) | `local-baseline` | PASS | No | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configurin |
-| [`threejs-geometry`](./threejs-geometry/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertice |
-| [`threejs-interaction`](./threejs-interaction/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection |
-| [`threejs-lighting`](./threejs-lighting/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing l |
-| [`threejs-loaders`](./threejs-loaders/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing |
-| [`threejs-materials`](./threejs-materials/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating cust |
-| [`threejs-postprocessing`](./threejs-postprocessing/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creatin |
-| [`threejs-shaders`](./threejs-shaders/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing frag |
-| [`threejs-skills`](./threejs-skills/SKILL.md) | `local-baseline` | PASS | No | Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphics, WebGL experiences, 3D visu |
-| [`threejs-textures`](./threejs-textures/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, H |
 | [`triage-frontend-issues`](./triage-frontend-issues/SKILL.md) | `getsentry/skills` | PASS | No | Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. Use when asked to "triage issues", "triage the javas |
 | [`trpc`](./trpc/SKILL.md) | `Mindrally/skills` | PASS | No | Guidelines for writing Next.js apps with tRPC v11 for end-to-end typesafe APIs |
 | [`trpc-fullstack`](./trpc-fullstack/SKILL.md) | `local-baseline` | PASS | No | Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns. |
@@ -520,8 +478,8 @@
 | [`vercel-react-view-transitions`](./vercel-react-view-transitions/SKILL.md) | `vercel-labs/agent-skills` | PASS | No | Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType |
 | [`vibe-code-cleanup`](./vibe-code-cleanup/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.). Removes dead imports, unused files, and |
 | [`vibrant`](./vibrant/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | Lively, colorful design with bold playful typography, warm accents, and dynamic visual energy. |
-| [`video-animatic`](./video-animatic/SKILL.md) | `alirezarezvani/claude-skills` | REVIEW_SCRIPTS | Yes | Use when building an animation, motion graphic, kinetic type, animated chart from data, or animatic with code and rendering it to MP4 frame- |
 | [`vintage`](./vintage/SKILL.md) | `bergside/awesome-design-skills` | PASS | No | 1950s-1990s nostalgia with skeuomorphic touches, grainy textures, retro color palettes, and pixel-style typography. |
+| [`visual-design-foundations`](./visual-design-foundations/SKILL.md) | `wshobson/agents` | PASS | No | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design  |
 | [`vue-expert`](./vue-expert/SKILL.md) | `jeffallan/claude-skills` | PASS | No | Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, sets up Pinia stores, scaffolds Quasar/Capaci |
 | [`vue-expert-js`](./vue-expert-js/SKILL.md) | `jeffallan/claude-skills` | PASS | No | Creates Vue 3 components, builds vanilla JS composables, configures Vite projects, and sets up routing and state management using JavaScript |
 | [`vue-patterns`](./vue-patterns/SKILL.md) | `affaan-m/everything-claude-code` | PASS | No | Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nux |
@@ -529,8 +487,8 @@
 | [`vue-typescript`](./vue-typescript/SKILL.md) | `Mindrally/skills` | PASS | No | Expert in Vue.js TypeScript development with Vite, Pinia, and modern UI frameworks |
 | [`vuejs-typescript-best-practices`](./vuejs-typescript-best-practices/SKILL.md) | `Mindrally/skills` | PASS | No | Vue.js and TypeScript best practices for building performant applications with Vite, Pinia, VueUse, and Tailwind CSS. |
 | [`wasp-add-feature`](./wasp-add-feature/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a W |
-| [`watch-igaming`](./watch-igaming/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, |
 | [`web-artifacts-builder`](./web-artifacts-builder/SKILL.md) | `local-baseline` | REVIEW_SCRIPTS | Yes | To build powerful frontend claude.ai artifacts, follow these steps: |
+| [`web-component-design`](./web-component-design/SKILL.md) | `wshobson/agents` | PASS | No | Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when  |
 | [`web-design-system`](./web-design-system/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows  |
 | [`web-review`](./web-review/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibil |
 | [`widget-based-design`](./widget-based-design/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Web and App implementation guide for Widget-Based Design. Trigger when user wants modular blocks, iOS Home Screen aesthetics, and customizab |

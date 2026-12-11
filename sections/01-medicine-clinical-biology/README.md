@@ -592,7 +592,6 @@
 | [`community-health-worker`](./community-health-worker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Community Health Worker — screening a client for social-determinants-of-health barriers, triaging a  |
 | [`compbioagent-explorer`](./compbioagent-explorer/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | name: compbioagent-explorer |
 | [`computational-pathology-agent`](./computational-pathology-agent/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | name: computational-pathology-agent |
-| [`connect-observability`](./connect-observability/SKILL.md) | `microsoft/skills` | REVIEW_SCRIPTS | Yes | Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operation |
 | [`consensus-sequences`](./consensus-sequences/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | name: bio-consensus-sequences |
 | [`context-degradation`](./context-degradation/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Language models exhibit predictable degradation patterns as context length increases. Understanding these patterns is essential for diagnosi |
 | [`contribute`](./contribute/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when sending local changes back to the project (an added journal profile, a fixed checklist item, an adapted skill) or reporting a false |
@@ -716,7 +715,6 @@
 | [`field-test`](./field-test/SKILL.md) | `cyanheads/pubmed-mcp-server` | PASS | No | Unit tests (`add-test` skill) verify handler logic with mocked context. Field testing exercises the real HTTP transport with real JSON-RPC:  |
 | [`fill-icmje-coi`](./fill-icmje-coi/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when each author needs an ICMJE Conflict of Interest disclosure form (coi_disclosure.docx) for submission. Clones a pre-filled synthetic |
 | [`fill-protocol`](./fill-protocol/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when an institutional Word form (.doc/.docx IRB protocol, ethics application, grant template) must be filled without breaking its styles |
-| [`film-crew`](./film-crew/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script super |
 | [`filtering-best-practices`](./filtering-best-practices/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | name: bio-variant-calling-filtering-best-practices |
 | [`find-cohort-gap`](./find-cohort-gap/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when looking for research topics a longitudinal cohort database can answer (NHIS, UK Biobank, an institutional EMR or registry). Profile |
 | [`find-journal`](./find-journal/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when choosing where to submit a manuscript. Matches the abstract against curated journal profiles and returns ranked picks with scope fi |
@@ -1028,6 +1026,7 @@
 | [`polish-language`](./polish-language/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when a manuscript needs a copy-edit for consistency and non-native English clarity. Flags abbreviation, US/UK spelling, en-dash range, P |
 | [`popeve-variant-predictor-agent`](./popeve-variant-predictor-agent/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | name: 'popeve-variant-predictor-agent' |
 | [`post-processing`](./post-processing/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | Extract, analyze, and visualize simulation output data. Use for field extraction, time series analysis, line profiles, statistical summaries |
+| [`pptx-reference-deck-analysis`](./pptx-reference-deck-analysis/SKILL.md) | `wshobson/agents` | REVIEW_SCRIPTS | Yes | Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or sa |
 | [`precision-oncology-agent`](./precision-oncology-agent/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | name: precision-oncology-agent |
 | [`preprocess-imaging`](./preprocess-imaging/SKILL.md) | `Aperivue/medsci-skills` | PASS | No | Renamed to /imaging-data in v6 (removed in v7). |
 | [`present-paper`](./present-paper/SKILL.md) | `Aperivue/medsci-skills` | REVIEW_SCRIPTS | Yes | Use when preparing an academic talk such as a journal club, grand rounds, seminar, conference presentation, or lecture/teaching deck. Analyz |
@@ -1179,6 +1178,7 @@
 | [`snp-phewas`](./snp-phewas/SKILL.md) | `ClawBio/ClawBio` | REVIEW_SCRIPTS | Yes | You are **SNP PheWAS**, a specialised ClawBio agent for phenome-wide association lookups. |
 | [`solidping`](./solidping/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40 |
 | [`solublempnn`](./solublempnn/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | > **First time?** See [Installation Guide](../../docs/installation.md) to set up Modal and biomodals. |
+| [`spark-training-gotchas`](./spark-training-gotchas/SKILL.md) | `wshobson/agents` | REVIEW_SCRIPTS | Yes | Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX Spark fails to start, |
 | [`spatial-agent`](./spatial-agent/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | name: 'spatial-agent' |
 | [`spatial-communication`](./spatial-communication/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | name: bio-spatial-transcriptomics-spatial-communication |
 | [`spatial-data-io`](./spatial-data-io/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | REVIEW_SCRIPTS | Yes | name: bio-spatial-transcriptomics-spatial-data-io |

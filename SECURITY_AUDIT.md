@@ -1,11 +1,10 @@
 # Security Audit Report
 
-- **Raw `SKILL.md` Candidates Scanned:** 21239
-- **Quarantined & Excluded Skills:** 113
+- **Raw `SKILL.md` Candidates Scanned:** 21,960
+- **Quarantined & Excluded Skills:** 114
 - **Rules Enforced:** Prompt override detection, `curl|sh` / `wget|sh`, PowerShell remote `IEX`, obfuscated Base64 payloads, and credential path + outbound network exfiltration.
 
 ## Quarantined by Repository
-
 | Repository | Flagged Count |
 |---|---|
 | `sickn33/antigravity-awesome-skills` | 43 |
@@ -27,6 +26,7 @@
 | `getsentry/skills` | 1 |
 | `hashicorp/agent-skills` | 1 |
 | `huggingface/skills` | 1 |
+| `scenario-labs/skills` | 1 |
 
 ## Details
 | Skill | Repository | Flags |
@@ -73,6 +73,7 @@
 | `hf-cli` | `huggingface/skills` | `curl_pipe_shell@SKILL.md` |
 | `render-deploy` | `openai/skills` | `curl_pipe_shell@SKILL.md` |
 | `sentry` | `openai/skills` | `curl_pipe_shell@SKILL.md` |
+| `scenario-blender-hair` | `scenario-labs/skills` | `curl_pipe_shell@SKILL.md` |
 | `effective-agent-skills` | `sickn33/antigravity-awesome-skills` | `prompt_override@SKILL.md` |
 | `agent-evals` | `sickn33/antigravity-awesome-skills` | `prompt_override@SKILL.md` |
 | `ai-red-teaming` | `sickn33/antigravity-awesome-skills` | `prompt_override@SKILL.md` |

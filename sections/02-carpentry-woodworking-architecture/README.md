@@ -1,7 +1,7 @@
 # Carpentry, Woodworking & Architecture
 ## النجارة والأخشاب والعمارة والبناء
 
-- **Skills Count:** 50
+- **Skills Count:** 47
 - **Selective Download (Sparse Checkout):**
   ```bash
   git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -47,16 +47,13 @@
 | [`fire-life-safety`](./fire-life-safety/SKILL.md) | `Abhinavbwj/Skills-Architects` | PASS | No | This skill provides practitioner-grade knowledge of fire and life safety design |
 | [`furniture-finisher`](./furniture-finisher/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Furniture Finisher — deciding whether a wood species needs a wash coat before staining to prevent bl |
 | [`geographic-foundations`](./geographic-foundations/SKILL.md) | `Abhinavbwj/Skills-Architects` | PASS | No | Auto-activated layer that detects geographic context and routes architectural queries to the correct country-specific regulatory dossier. Lo |
-| [`hardwood-furniture-cad`](./hardwood-furniture-cad/SKILL.md) | `alicanrowe/hardwood-furniture-cad` | REVIEW_SCRIPTS | Yes | Use when modelling, editing, exporting, drawing, rendering or writing up solid hardwood furniture in CAD (Blender, build123d, CadQuery, any  |
 | [`interior-render-iteration`](./interior-render-iteration/SKILL.md) | `constructelligence-lab/construction-agent-skills` | PASS | No | Refine an AI-generated interior image one change at a time — keeping the room, camera, materials and light that already work — by writing a  |
 | [`landscape-architect`](./landscape-architect/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Landscape Architect — designing a site grading/drainage plan, selecting a planting palette for a cli |
 | [`marine-engineer-naval-architect`](./marine-engineer-naval-architect/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Marine Engineer / Naval Architect — computing displacement and hydrostatic particulars from hull-for |
 | [`material-selection`](./material-selection/SKILL.md) | `Abhinavbwj/Skills-Architects` | PASS | No | Architectural material properties, durability, sustainability, specification, detailing, life-cycle assessment, and material palettes for bu |
 | [`network-architect`](./network-architect/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Computer Network Architect — auditing a redundancy design for hidden single points of failure, sizin |
-| [`seating-load-check`](./seating-load-check/SKILL.md) | `alicanrowe/seating-load-check` | REVIEW_SCRIPTS | Yes | Use when designing, modelling or reviewing anything people sit on (chairs, stools, benches, sawhorses, perches, metal or printed seating) to |
 | [`spatial-planning`](./spatial-planning/SKILL.md) | `Abhinavbwj/Skills-Architects` | PASS | No | The floor plan archetype determines nearly every downstream design decision — structural grid, facade rhythm, servicing strategy, daylight p |
 | [`structural-systems`](./structural-systems/SKILL.md) | `Abhinavbwj/Skills-Architects` | PASS | No | The choice of structural system is one of the earliest and most consequential decisions in building design. It determines floor-to-floor hei |
-| [`wood-model-maker`](./wood-model-maker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Wood Model Maker — calculating each scaled dimension directly from the original full-scale source ra |
 | [`wood-patternmaker`](./wood-patternmaker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Wood Patternmaker — applying the correct metal-specific shrink rule to pattern dimensions rather tha |
 | [`wood-sawing-machine-operator`](./wood-sawing-machine-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Sawing Machine Setter, Operator, or Tender (wood) — planning a cut sequence to route around a defect |
 | [`woodworking-machine-operator`](./woodworking-machine-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Woodworking Machine Setter, Operator, or Tender (routers, shapers, planers, jointers, sanders) — dia |

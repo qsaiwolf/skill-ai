@@ -1,7 +1,7 @@
 # Mechanical, HVAC, CAD, CNC & Robotics
 ## الميكانيكا والتكييف وCAD/CNC والروبوتات
 
-- **Skills Count:** 106
+- **Skills Count:** 101
 - **Selective Download (Sparse Checkout):**
   ```bash
   git clone --filter=blob:none --sparse https://github.com/qsaiwolf/skill-ai.git
@@ -22,14 +22,12 @@
 | [`bicycle-repairer`](./bicycle-repairer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a bicycle repairer — diagnosing drivetrain skip and quoting chain-vs-cassette replacement, torquing ca |
 | [`bosl2-attachment`](./bosl2-attachment/SKILL.md) | `Ranch-Hand-Robotics/openscad_skills` | PASS | No | Understand key concepts behind BOSL2's attachable/anchor system, including how to position parts reliably on faces, edges, and corners. |
 | [`bosl2-joiners`](./bosl2-joiners/SKILL.md) | `Ranch-Hand-Robotics/openscad_skills` | PASS | No | Learn how to create mating tab/socket geometry using BOSL2 joiners and attach them to specific faces or corners. |
-| [`cad`](./cad/SKILL.md) | `earthtojake/text-to-cad` | PASS | No | Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the t |
 | [`cad-design-review`](./cad-design-review/SKILL.md) | `RamunasSab/cad-design-review` | REVIEW_SCRIPTS | Yes | Review manufacturing-ready mechanical part models, engineering drawings, and assemblies. Covers ISO fits and tolerances, general tolerances  |
 | [`chemist-analyst`](./chemist-analyst/SKILL.md) | `asoshnin/OpenClaw-Medical-Skills` | PASS | No | Analyze events through the disciplinary lens of chemistry, applying rigorous chemical principles (atomic theory, bonding, thermodynamics, ki |
 | [`cnc-programmer`](./cnc-programmer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Computer Numerically Controlled (CNC) Tool Programmer — calculating stepover from a scallop-height/s |
 | [`cnc-tool-operator`](./cnc-tool-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a CNC Tool Operator — diagnosing a dimension trending toward its tolerance limit across consecutive pa |
 | [`code-as-policy`](./code-as-policy/SKILL.md) | `arpitg1304/robotics-agent-skills` | PASS | No | In this paradigm the model is the engineer, not the controller. It writes a program that turns |
 | [`design-space-explore`](./design-space-explore/SKILL.md) | `anthropics/claude-plugins-official` | PASS | No | Generates a batch of CAD variants directly in Autodesk Fusion by applying changed parameters to an engineer's existing model, never designin |
-| [`design-thinking`](./design-thinking/SKILL.md) | `sickn33/antigravity-awesome-skills` | PASS | No | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cross-d |
 | [`diesel-truck-mechanic`](./diesel-truck-mechanic/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Diesel Truck Mechanic — diagnosing a DPF/DEF/SCR derate or fault code, deciding whether a defect mee |
 | [`docker-ros2-development`](./docker-ros2-development/SKILL.md) | `arpitg1304/robotics-agent-skills` | PASS | No | - Writing Dockerfiles for ROS2 workspaces with colcon builds |
 | [`drilling-boring-machine-operator`](./drilling-boring-machine-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Drilling and Boring Machine Tool Setter, Operator, or Tender — deciding whether a hole's depth-to-di |
@@ -63,7 +61,6 @@
 | [`mechanical-insulator`](./mechanical-insulator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Mechanical Insulator — specifying pipe, duct, or equipment insulation thickness and material by gove |
 | [`mechatronics-engineer`](./mechatronics-engineer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Mechatronics Engineer — designing a backlash-compensation or motion-control algorithm for an electro |
 | [`metal-layout-worker`](./metal-layout-worker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Layout Worker, Metal and Plastic — deciding whether to measure a feature directly from the establish |
-| [`metal-plastic-model-maker`](./metal-plastic-model-maker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Model Maker, Metal and Plastic — checking whether a machined or hand-fabricated prototype's features |
 | [`metal-plastic-patternmaker`](./metal-plastic-patternmaker/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Patternmaker, Metal and Plastic — recognizing that CNC machining precision doesn't exempt a pattern  |
 | [`metal-pourer-caster`](./metal-pourer-caster/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Metal Pourer/Caster — tracking melt treatment fade time separately from pour temperature, verifying  |
 | [`metal-refining-furnace-operator`](./metal-refining-furnace-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Metal-Refining Furnace Operator — calculating an alloy addition that accounts for element-specific r |
@@ -85,7 +82,6 @@
 | [`punch-press-operator`](./punch-press-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Cutting, Punching, or Press Machine Setter, Operator, or Tender — diagnosing whether a progressive d |
 | [`pycalphad`](./pycalphad/SKILL.md) | `K-Dense-AI/claude-scientific-skills` | REVIEW_SCRIPTS | Yes | Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databases using pycalphad. Us |
 | [`rail-car-repairer`](./rail-car-repairer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Rail Car Repairer — deciding whether a wheel/coupler/brake defect meets a bad-order condemning limit |
-| [`render`](./render/SKILL.md) | `earthtojake/text-to-cad` | PASS | No | Renders photoreal images and videos of a text-to-cad model, a STEP or an xbf with Blender - a hero shot, a product or README picture, a turn |
 | [`rig-onboarding`](./rig-onboarding/SKILL.md) | `arpitg1304/robotics-agent-skills` | PASS | No | Most failures on a new robot are not program bugs. They are wrong assumptions about the |
 | [`robot-app-harness`](./robot-app-harness/SKILL.md) | `arpitg1304/robotics-agent-skills` | PASS | No | Write robot software the way you write any other software with a test suite: discover what |
 | [`robot-bringup`](./robot-bringup/SKILL.md) | `arpitg1304/robotics-agent-skills` | PASS | No | - Configuring a robot to automatically start its full ROS2 stack on boot via systemd |
@@ -114,5 +110,4 @@
 | [`tool-grinder-sharpener`](./tool-grinder-sharpener/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Tool Grinder, Filer, or Sharpener — reading a wear pattern as diagnostic information about its under |
 | [`trial-evaluation`](./trial-evaluation/SKILL.md) | `arpitg1304/robotics-agent-skills` | REVIEW_SCRIPTS | Yes | Robot trials are expensive, so samples are small, and small samples lie. Nine successes out of |
 | [`welder`](./welder/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Welder — computing actual heat input from as-run voltage/amperage/travel speed against a WPS's quali |
-| [`welding-engineer`](./welding-engineer/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Welding Engineer — writing and qualifying a Welding Procedure Specification (WPS) through a Procedur |
 | [`welding-soldering-brazing-machine-operator`](./welding-soldering-brazing-machine-operator/SKILL.md) | `wonsukchoi/domain-experts` | PASS | No | Use when a task needs the judgment of a Welding, Soldering, or Brazing Machine Setter, Operator, or Tender — tracking electrode tip wear aga |
